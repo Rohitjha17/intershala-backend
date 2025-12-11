@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+signed_pdfs/
+*.log
+.DS_Store
+
